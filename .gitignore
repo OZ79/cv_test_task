@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ML models
+*.pt
+*.pth
+*.onnx
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.env/

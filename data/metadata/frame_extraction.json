@@ -1,0 +1,107 @@
+[
+    {
+        "video_name": "train_A",
+        "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_A.mp4",
+        "status": "success",
+        "source_fps": 29.97002997002997,
+        "sample_fps": 2.0,
+        "duration_seconds": 19.2192,
+        "total_source_frames": 576,
+        "frames_extracted": 39,
+        "frames_failed": 0,
+        "output_dir": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/frames/train/train_A",
+        "video_info": {
+            "video_name": "train_A",
+            "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_A.mp4",
+            "fps": 29.97002997002997,
+            "frame_count": 576,
+            "width": 1920,
+            "height": 1080,
+            "duration_seconds": 19.2192
+        }
+    },
+    {
+        "video_name": "train_B",
+        "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_B.mp4",
+        "status": "success",
+        "source_fps": 24.0,
+        "sample_fps": 2.0,
+        "duration_seconds": 31.25,
+        "total_source_frames": 750,
+        "frames_extracted": 63,
+        "frames_failed": 0,
+        "output_dir": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/frames/train/train_B",
+        "video_info": {
+            "video_name": "train_B",
+            "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_B.mp4",
+            "fps": 24.0,
+            "frame_count": 750,
+            "width": 1920,
+            "height": 1080,
+            "duration_seconds": 31.25
+        }
+    },
+    {
+        "video_name": "train_C",
+        "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_C.mp4",
+        "status": "success",
+        "source_fps": 23.976023976023978,
+        "sample_fps": 2.0,
+        "duration_seconds": 16.891875,
+        "total_source_frames": 405,
+        "frames_extracted": 34,
+        "frames_failed": 0,
+        "output_dir": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/frames/train/train_C",
+        "video_info": {
+            "video_name": "train_C",
+            "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_C.mp4",
+            "fps": 23.976023976023978,
+            "frame_count": 405,
+            "width": 1920,
+            "height": 1080,
+            "duration_seconds": 16.891875
+        }
+    },
+    {
+        "video_name": "train_D",
+        "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_D.mp4",
+        "status": "success",
+        "source_fps": 29.97002997002997,
+        "sample_fps": 2.0,
+        "duration_seconds": 24.491133333333334,
+        "total_source_frames": 734,
+        "frames_extracted": 49,
+        "frames_failed": 0,
+        "output_dir": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/frames/train/train_D",
+        "video_info": {
+            "video_name": "train_D",
+            "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/train/train_D.mp4",
+            "fps": 29.97002997002997,
+            "frame_count": 734,
+            "width": 1920,
+            "height": 1080,
+            "duration_seconds": 24.491133333333334
+        }
+    },
+    {
+        "video_name": "eval",
+        "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/eval/eval.mp4",
+        "status": "success",
+        "source_fps": 30.0,
+        "sample_fps": 2.0,
+        "duration_seconds": 30.6,
+        "total_source_frames": 918,
+        "frames_extracted": 62,
+        "frames_failed": 0,
+        "output_dir": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/frames/eval/eval",
+        "video_info": {
+            "video_name": "eval",
+            "video_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/raw/eval/eval.mp4",
+            "fps": 30.0,
+            "frame_count": 918,
+            "width": 1080,
+            "height": 1920,
+            "duration_seconds": 30.6
+        }
+    }
+]

@@ -1,0 +1,6 @@
+path: /Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/dataset
+train: images/train
+val: images/val
+
+names:
+  0: vehicle

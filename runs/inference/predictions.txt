@@ -1,0 +1,337 @@
+Image: eval_00000_000.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9267 bbox=[450.53, 968.34, 548.11, 1149.47]
+  class=vehicle confidence=0.8056 bbox=[343.65, 768.46, 417.92, 830.23]
+
+Image: eval_00001_000.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9773 bbox=[446.8, 971.33, 548.28, 1162.7]
+  class=vehicle confidence=0.7119 bbox=[630.5, 137.57, 753.97, 425.47]
+
+Image: eval_00002_001.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9179 bbox=[442.63, 978.71, 544.15, 1165.38]
+
+Image: eval_00003_001.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9307 bbox=[438.34, 988.84, 545.12, 1171.22]
+  class=vehicle confidence=0.7798 bbox=[227.2, 0.22, 300.03, 65.82]
+
+Image: eval_00004_002.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9515 bbox=[438.27, 995.51, 538.47, 1185.31]
+  class=vehicle confidence=0.9258 bbox=[201.83, 105.97, 286.06, 252.84]
+  class=vehicle confidence=0.7340 bbox=[726.92, 293.82, 776.39, 336.06]
+
+Image: eval_00005_002.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9552 bbox=[438.05, 1002.18, 538.09, 1190.63]
+  class=vehicle confidence=0.9052 bbox=[191.77, 309.1, 280.33, 466.06]
+
+Image: eval_00006_003.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9348 bbox=[177.02, 542.51, 272.89, 707.65]
+  class=vehicle confidence=0.9279 bbox=[431.95, 1015.17, 537.83, 1204.62]
+
+Image: eval_00007_003.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9685 bbox=[434.43, 1019.49, 538.6, 1211.68]
+  class=vehicle confidence=0.9290 bbox=[174.42, 803.01, 269.44, 972.19]
+  class=vehicle confidence=0.7371 bbox=[628.4, 986.04, 826.2, 1305.39]
+
+Image: eval_00008_004.000s.jpg
+Detections: 4
+  class=vehicle confidence=0.9665 bbox=[434.85, 1023.74, 536.69, 1214.09]
+  class=vehicle confidence=0.9553 bbox=[171.26, 1093.01, 270.65, 1282.96]
+  class=vehicle confidence=0.8454 bbox=[550.03, 11.92, 640.56, 155.27]
+  class=vehicle confidence=0.8209 bbox=[644.15, 1170.23, 837.06, 1485.97]
+
+Image: eval_00009_004.500s.jpg
+Detections: 6
+  class=vehicle confidence=0.9681 bbox=[431.08, 1031.37, 538.65, 1216.94]
+  class=vehicle confidence=0.9235 bbox=[169.89, 1433.86, 273.46, 1646.86]
+  class=vehicle confidence=0.9008 bbox=[144.81, 0.02, 234.51, 161.87]
+  class=vehicle confidence=0.8840 bbox=[557.12, 116.5, 642.34, 262.07]
+  class=vehicle confidence=0.8580 bbox=[539.43, 3.39, 620.21, 109.01]
+  class=vehicle confidence=0.7685 bbox=[671.75, 1348.36, 873.45, 1697.77]
+
+Image: eval_00010_005.000s.jpg
+Detections: 5
+  class=vehicle confidence=0.9780 bbox=[138.9, 143.54, 237.13, 346.23]
+  class=vehicle confidence=0.9707 bbox=[432.39, 1038.49, 537.6, 1221.27]
+  class=vehicle confidence=0.9527 bbox=[538.75, 82.87, 625.07, 212.82]
+  class=vehicle confidence=0.9113 bbox=[559.45, 229.99, 649.26, 374.22]
+  class=vehicle confidence=0.7086 bbox=[175.5, 1834.65, 268.58, 1917.78]
+
+Image: eval_00011_005.500s.jpg
+Detections: 4
+  class=vehicle confidence=0.9654 bbox=[434.49, 1042.25, 535.59, 1226.56]
+  class=vehicle confidence=0.9614 bbox=[136.55, 312.54, 237.51, 522.36]
+  class=vehicle confidence=0.8921 bbox=[544.29, 191.45, 639.8, 326.3]
+  class=vehicle confidence=0.7697 bbox=[564.18, 340.47, 664.71, 493.77]
+
+Image: eval_00012_006.000s.jpg
+Detections: 5
+  class=vehicle confidence=0.9670 bbox=[433.56, 1044.16, 537.42, 1235.14]
+  class=vehicle confidence=0.9631 bbox=[139.72, 479.57, 241.5, 695.77]
+  class=vehicle confidence=0.9378 bbox=[576.36, 454.99, 673.5, 614.36]
+  class=vehicle confidence=0.9252 bbox=[557.59, 297.22, 648.06, 442.16]
+  class=vehicle confidence=0.7137 bbox=[845.37, 1434.26, 904.86, 1497.4]
+
+Image: eval_00013_006.500s.jpg
+Detections: 5
+  class=vehicle confidence=0.9920 bbox=[140.34, 647.63, 247.84, 872.73]
+  class=vehicle confidence=0.9695 bbox=[433.7, 1047.58, 538.63, 1239.11]
+  class=vehicle confidence=0.9088 bbox=[565.13, 408.61, 663.78, 562.24]
+  class=vehicle confidence=0.8844 bbox=[589.91, 578.44, 691.8, 741.66]
+  class=vehicle confidence=0.7481 bbox=[874.29, 1629.28, 941.75, 1698.84]
+
+Image: eval_00014_007.000s.jpg
+Detections: 4
+  class=vehicle confidence=0.9590 bbox=[142.07, 831.39, 255.85, 1057.47]
+  class=vehicle confidence=0.9496 bbox=[581.7, 528.03, 678.26, 684.5]
+  class=vehicle confidence=0.9464 bbox=[434.51, 1054.87, 538.56, 1244.8]
+  class=vehicle confidence=0.9371 bbox=[603.92, 707.9, 709.38, 877.05]
+
+Image: eval_00015_007.500s.jpg
+Detections: 4
+  class=vehicle confidence=0.9614 bbox=[624.71, 846.37, 733.25, 1021.98]
+  class=vehicle confidence=0.9520 bbox=[434.0, 1065.15, 538.93, 1255.49]
+  class=vehicle confidence=0.9318 bbox=[599.27, 658.49, 699.91, 819.3]
+  class=vehicle confidence=0.7664 bbox=[141.67, 1025.32, 262.97, 1259.05]
+
+Image: eval_00016_008.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9573 bbox=[436.63, 1067.11, 540.54, 1259.72]
+  class=vehicle confidence=0.9384 bbox=[647.38, 989.93, 756.84, 1186.59]
+  class=vehicle confidence=0.9126 bbox=[621.15, 790.14, 722.93, 958.87]
+
+Image: eval_00017_008.500s.jpg
+Detections: 4
+  class=vehicle confidence=0.9477 bbox=[437.43, 1072.33, 543.74, 1264.64]
+  class=vehicle confidence=0.9404 bbox=[670.29, 1153.54, 786.54, 1360.38]
+  class=vehicle confidence=0.9162 bbox=[638.51, 935.43, 749.55, 1114.96]
+  class=vehicle confidence=0.7524 bbox=[143.93, 1491.79, 273.01, 1790.02]
+
+Image: eval_00018_009.000s.jpg
+Detections: 4
+  class=vehicle confidence=0.9613 bbox=[438.81, 1077.94, 547.61, 1271.46]
+  class=vehicle confidence=0.9538 bbox=[694.69, 1323.53, 813.91, 1564.46]
+  class=vehicle confidence=0.9349 bbox=[661.42, 1093.65, 779.26, 1284.42]
+  class=vehicle confidence=0.8844 bbox=[176.99, 61.26, 246.22, 181.35]
+
+Image: eval_00019_009.500s.jpg
+Detections: 4
+  class=vehicle confidence=0.9590 bbox=[691.84, 1263.96, 804.53, 1477.6]
+  class=vehicle confidence=0.9573 bbox=[441.31, 1084.23, 549.7, 1281.4]
+  class=vehicle confidence=0.9461 bbox=[722.25, 1521.25, 854.04, 1787.58]
+  class=vehicle confidence=0.8859 bbox=[184.12, 325.47, 260.94, 454.88]
+
+Image: eval_00020_010.000s.jpg
+Detections: 4
+  class=vehicle confidence=0.9451 bbox=[444.09, 1089.38, 552.57, 1287.07]
+  class=vehicle confidence=0.9243 bbox=[716.1, 1458.83, 838.41, 1693.24]
+  class=vehicle confidence=0.9078 bbox=[187.91, 621.3, 274.96, 769.02]
+  class=vehicle confidence=0.8438 bbox=[750.32, 1742.9, 880.16, 1917.17]
+
+Image: eval_00021_010.500s.jpg
+Detections: 4
+  class=vehicle confidence=0.9712 bbox=[191.52, 972.13, 285.49, 1138.42]
+  class=vehicle confidence=0.9554 bbox=[448.5, 1092.3, 554.49, 1291.73]
+  class=vehicle confidence=0.9016 bbox=[745.91, 1662.44, 879.52, 1920.0]
+  class=vehicle confidence=0.8959 bbox=[736.61, 1657.87, 1080.0, 1920.0]
+
+Image: eval_00022_011.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9538 bbox=[453.07, 1095.03, 557.39, 1296.65]
+  class=vehicle confidence=0.9299 bbox=[190.72, 1373.35, 291.42, 1561.17]
+
+Image: eval_00023_011.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9716 bbox=[453.8, 1098.51, 559.75, 1303.55]
+  class=vehicle confidence=0.7431 bbox=[194.5, 1827.48, 299.31, 1920.0]
+
+Image: eval_00024_012.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9619 bbox=[457.89, 1104.19, 562.3, 1306.06]
+
+Image: eval_00025_012.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9660 bbox=[459.1, 1107.29, 562.52, 1306.84]
+
+Image: eval_00026_013.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9583 bbox=[460.91, 1111.61, 568.26, 1309.64]
+
+Image: eval_00027_013.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9534 bbox=[462.16, 1110.96, 571.08, 1309.67]
+
+Image: eval_00028_014.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9610 bbox=[463.78, 1111.85, 572.4, 1309.73]
+
+Image: eval_00029_014.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9736 bbox=[466.1, 1113.7, 574.27, 1310.81]
+
+Image: eval_00030_015.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9517 bbox=[467.15, 1127.15, 576.53, 1326.53]
+
+Image: eval_00031_015.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9667 bbox=[472.66, 1137.74, 579.47, 1334.22]
+
+Image: eval_00032_016.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9709 bbox=[480.19, 1139.9, 579.5, 1339.13]
+
+Image: eval_00033_016.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9604 bbox=[480.65, 1139.27, 583.11, 1335.1]
+
+Image: eval_00034_017.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9604 bbox=[478.97, 1121.61, 581.87, 1319.13]
+  class=vehicle confidence=0.8041 bbox=[507.82, 1702.5, 615.99, 1920.0]
+
+Image: eval_00035_017.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9718 bbox=[478.01, 1089.91, 576.78, 1283.19]
+  class=vehicle confidence=0.9536 bbox=[499.75, 1625.89, 609.43, 1861.57]
+
+Image: eval_00036_018.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9796 bbox=[491.85, 1588.94, 601.55, 1815.59]
+  class=vehicle confidence=0.9716 bbox=[475.33, 1064.17, 574.81, 1252.48]
+
+Image: eval_00037_018.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9352 bbox=[479.31, 1575.19, 596.21, 1808.52]
+  class=vehicle confidence=0.9235 bbox=[472.78, 1037.41, 571.89, 1218.45]
+  class=vehicle confidence=0.7386 bbox=[708.45, 1230.38, 759.96, 1256.29]
+
+Image: eval_00038_019.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9547 bbox=[484.36, 1596.02, 595.3, 1824.55]
+  class=vehicle confidence=0.9454 bbox=[466.52, 1018.51, 567.94, 1205.4]
+
+Image: eval_00039_019.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.8931 bbox=[482.85, 1618.01, 592.09, 1859.57]
+  class=vehicle confidence=0.8810 bbox=[463.79, 1003.14, 561.71, 1185.9]
+
+Image: eval_00040_020.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9392 bbox=[481.03, 1646.17, 588.78, 1889.87]
+  class=vehicle confidence=0.9218 bbox=[463.33, 988.31, 558.83, 1169.39]
+  class=vehicle confidence=0.7893 bbox=[192.03, 4.0, 264.91, 104.52]
+
+Image: eval_00041_020.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9483 bbox=[476.44, 1692.12, 586.27, 1920.0]
+  class=vehicle confidence=0.8950 bbox=[463.37, 978.71, 555.92, 1163.48]
+  class=vehicle confidence=0.8103 bbox=[187.23, 191.86, 266.15, 333.2]
+
+Image: eval_00042_021.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9505 bbox=[461.89, 971.97, 554.18, 1152.7]
+  class=vehicle confidence=0.9092 bbox=[478.29, 1723.49, 581.03, 1920.0]
+  class=vehicle confidence=0.8642 bbox=[176.54, 430.84, 262.56, 587.53]
+
+Image: eval_00043_021.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9284 bbox=[461.16, 956.04, 553.6, 1139.91]
+  class=vehicle confidence=0.9270 bbox=[158.19, 709.87, 256.49, 878.14]
+  class=vehicle confidence=0.9203 bbox=[476.89, 1739.62, 579.88, 1917.94]
+
+Image: eval_00044_022.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9716 bbox=[142.22, 1032.06, 243.1, 1222.71]
+  class=vehicle confidence=0.9553 bbox=[457.37, 945.82, 553.34, 1119.12]
+  class=vehicle confidence=0.8841 bbox=[478.99, 1747.62, 579.57, 1916.52]
+
+Image: eval_00045_022.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9593 bbox=[115.81, 1422.06, 227.94, 1664.9]
+  class=vehicle confidence=0.9553 bbox=[457.11, 923.94, 551.25, 1109.98]
+  class=vehicle confidence=0.8657 bbox=[477.4, 1763.56, 585.69, 1915.44]
+
+Image: eval_00046_023.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9454 bbox=[451.76, 900.76, 550.73, 1076.75]
+  class=vehicle confidence=0.8893 bbox=[480.33, 1727.18, 588.87, 1920.0]
+  class=vehicle confidence=0.7654 bbox=[108.24, 1850.86, 216.19, 1920.0]
+
+Image: eval_00047_023.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9628 bbox=[453.33, 900.57, 551.08, 1085.26]
+  class=vehicle confidence=0.7692 bbox=[483.13, 1759.89, 588.3, 1918.43]
+
+Image: eval_00048_024.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9506 bbox=[455.21, 906.01, 551.22, 1092.13]
+
+Image: eval_00049_024.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9504 bbox=[451.76, 910.06, 551.97, 1093.64]
+
+Image: eval_00050_025.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9321 bbox=[447.33, 919.68, 550.92, 1098.6]
+
+Image: eval_00051_025.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9464 bbox=[442.41, 916.95, 549.53, 1098.18]
+
+Image: eval_00052_026.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9435 bbox=[440.52, 905.95, 546.08, 1089.02]
+  class=vehicle confidence=0.7627 bbox=[486.5, 1773.95, 593.9, 1917.12]
+
+Image: eval_00053_026.500s.jpg
+Detections: 2
+  class=vehicle confidence=0.9418 bbox=[442.42, 917.11, 548.3, 1094.58]
+  class=vehicle confidence=0.7023 bbox=[487.12, 1788.43, 592.73, 1916.06]
+
+Image: eval_00054_027.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9670 bbox=[448.92, 923.03, 550.32, 1107.14]
+  class=vehicle confidence=0.7526 bbox=[488.04, 1805.61, 599.12, 1919.02]
+
+Image: eval_00055_027.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9500 bbox=[449.97, 929.27, 552.79, 1115.53]
+
+Image: eval_00056_028.000s.jpg
+Detections: 1
+  class=vehicle confidence=0.9590 bbox=[453.08, 934.81, 553.99, 1121.04]
+
+Image: eval_00057_028.500s.jpg
+Detections: 1
+  class=vehicle confidence=0.9637 bbox=[459.76, 946.82, 556.89, 1136.47]
+
+Image: eval_00058_029.000s.jpg
+Detections: 2
+  class=vehicle confidence=0.9632 bbox=[459.59, 951.31, 561.1, 1143.54]
+  class=vehicle confidence=0.8096 bbox=[220.55, 0.5, 308.43, 136.44]
+
+Image: eval_00059_029.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9516 bbox=[457.61, 962.35, 561.71, 1151.63]
+  class=vehicle confidence=0.9377 bbox=[213.36, 234.26, 309.11, 422.93]
+  class=vehicle confidence=0.8889 bbox=[0.0, 478.09, 100.44, 656.82]
+
+Image: eval_00060_030.000s.jpg
+Detections: 3
+  class=vehicle confidence=0.9756 bbox=[208.55, 548.11, 310.81, 754.64]
+  class=vehicle confidence=0.9548 bbox=[458.78, 970.02, 562.13, 1163.95]
+  class=vehicle confidence=0.9076 bbox=[0.0, 635.33, 92.48, 816.44]
+
+Image: eval_00061_030.500s.jpg
+Detections: 3
+  class=vehicle confidence=0.9703 bbox=[201.24, 916.96, 313.1, 1139.11]
+  class=vehicle confidence=0.9308 bbox=[459.46, 974.17, 563.7, 1169.86]
+  class=vehicle confidence=0.8715 bbox=[0.0, 803.53, 85.93, 994.52]
+

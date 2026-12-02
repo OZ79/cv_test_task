@@ -1,0 +1,2035 @@
+[
+    {
+        "image": "eval_00000_000.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9266726970672607,
+                "bbox_xyxy": [
+                    450.53,
+                    968.34,
+                    548.11,
+                    1149.47
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8056193590164185,
+                "bbox_xyxy": [
+                    343.65,
+                    768.46,
+                    417.92,
+                    830.23
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00001_000.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9773117899894714,
+                "bbox_xyxy": [
+                    446.8,
+                    971.33,
+                    548.28,
+                    1162.7
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7118633985519409,
+                "bbox_xyxy": [
+                    630.5,
+                    137.57,
+                    753.97,
+                    425.47
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00002_001.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9178933501243591,
+                "bbox_xyxy": [
+                    442.63,
+                    978.71,
+                    544.15,
+                    1165.38
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00003_001.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9307464361190796,
+                "bbox_xyxy": [
+                    438.34,
+                    988.84,
+                    545.12,
+                    1171.22
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.779818058013916,
+                "bbox_xyxy": [
+                    227.2,
+                    0.22,
+                    300.03,
+                    65.82
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00004_002.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9514537453651428,
+                "bbox_xyxy": [
+                    438.27,
+                    995.51,
+                    538.47,
+                    1185.31
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9258468747138977,
+                "bbox_xyxy": [
+                    201.83,
+                    105.97,
+                    286.06,
+                    252.84
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7340279817581177,
+                "bbox_xyxy": [
+                    726.92,
+                    293.82,
+                    776.39,
+                    336.06
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00005_002.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9551870226860046,
+                "bbox_xyxy": [
+                    438.05,
+                    1002.18,
+                    538.09,
+                    1190.63
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9052377343177795,
+                "bbox_xyxy": [
+                    191.77,
+                    309.1,
+                    280.33,
+                    466.06
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00006_003.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9348486065864563,
+                "bbox_xyxy": [
+                    177.02,
+                    542.51,
+                    272.89,
+                    707.65
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9279183149337769,
+                "bbox_xyxy": [
+                    431.95,
+                    1015.17,
+                    537.83,
+                    1204.62
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00007_003.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9685158133506775,
+                "bbox_xyxy": [
+                    434.43,
+                    1019.49,
+                    538.6,
+                    1211.68
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9289843440055847,
+                "bbox_xyxy": [
+                    174.42,
+                    803.01,
+                    269.44,
+                    972.19
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7370705008506775,
+                "bbox_xyxy": [
+                    628.4,
+                    986.04,
+                    826.2,
+                    1305.39
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00008_004.000s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9664698839187622,
+                "bbox_xyxy": [
+                    434.85,
+                    1023.74,
+                    536.69,
+                    1214.09
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9553289413452148,
+                "bbox_xyxy": [
+                    171.26,
+                    1093.01,
+                    270.65,
+                    1282.96
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8453915119171143,
+                "bbox_xyxy": [
+                    550.03,
+                    11.92,
+                    640.56,
+                    155.27
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8209052085876465,
+                "bbox_xyxy": [
+                    644.15,
+                    1170.23,
+                    837.06,
+                    1485.97
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00009_004.500s.jpg",
+        "detections_count": 6,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9681169986724854,
+                "bbox_xyxy": [
+                    431.08,
+                    1031.37,
+                    538.65,
+                    1216.94
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9235162138938904,
+                "bbox_xyxy": [
+                    169.89,
+                    1433.86,
+                    273.46,
+                    1646.86
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9007635116577148,
+                "bbox_xyxy": [
+                    144.81,
+                    0.02,
+                    234.51,
+                    161.87
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8839587569236755,
+                "bbox_xyxy": [
+                    557.12,
+                    116.5,
+                    642.34,
+                    262.07
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8579692244529724,
+                "bbox_xyxy": [
+                    539.43,
+                    3.39,
+                    620.21,
+                    109.01
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7684950828552246,
+                "bbox_xyxy": [
+                    671.75,
+                    1348.36,
+                    873.45,
+                    1697.77
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00010_005.000s.jpg",
+        "detections_count": 5,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9780046343803406,
+                "bbox_xyxy": [
+                    138.9,
+                    143.54,
+                    237.13,
+                    346.23
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9706780910491943,
+                "bbox_xyxy": [
+                    432.39,
+                    1038.49,
+                    537.6,
+                    1221.27
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9526897072792053,
+                "bbox_xyxy": [
+                    538.75,
+                    82.87,
+                    625.07,
+                    212.82
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9113403558731079,
+                "bbox_xyxy": [
+                    559.45,
+                    229.99,
+                    649.26,
+                    374.22
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7086479067802429,
+                "bbox_xyxy": [
+                    175.5,
+                    1834.65,
+                    268.58,
+                    1917.78
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00011_005.500s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9654213786125183,
+                "bbox_xyxy": [
+                    434.49,
+                    1042.25,
+                    535.59,
+                    1226.56
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9614138603210449,
+                "bbox_xyxy": [
+                    136.55,
+                    312.54,
+                    237.51,
+                    522.36
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8921476006507874,
+                "bbox_xyxy": [
+                    544.29,
+                    191.45,
+                    639.8,
+                    326.3
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.769669234752655,
+                "bbox_xyxy": [
+                    564.18,
+                    340.47,
+                    664.71,
+                    493.77
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00012_006.000s.jpg",
+        "detections_count": 5,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9669540524482727,
+                "bbox_xyxy": [
+                    433.56,
+                    1044.16,
+                    537.42,
+                    1235.14
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9631288051605225,
+                "bbox_xyxy": [
+                    139.72,
+                    479.57,
+                    241.5,
+                    695.77
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9377617239952087,
+                "bbox_xyxy": [
+                    576.36,
+                    454.99,
+                    673.5,
+                    614.36
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9251754879951477,
+                "bbox_xyxy": [
+                    557.59,
+                    297.22,
+                    648.06,
+                    442.16
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7137462496757507,
+                "bbox_xyxy": [
+                    845.37,
+                    1434.26,
+                    904.86,
+                    1497.4
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00013_006.500s.jpg",
+        "detections_count": 5,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9920287728309631,
+                "bbox_xyxy": [
+                    140.34,
+                    647.63,
+                    247.84,
+                    872.73
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9695441126823425,
+                "bbox_xyxy": [
+                    433.7,
+                    1047.58,
+                    538.63,
+                    1239.11
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9087579250335693,
+                "bbox_xyxy": [
+                    565.13,
+                    408.61,
+                    663.78,
+                    562.24
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8844079971313477,
+                "bbox_xyxy": [
+                    589.91,
+                    578.44,
+                    691.8,
+                    741.66
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.748145341873169,
+                "bbox_xyxy": [
+                    874.29,
+                    1629.28,
+                    941.75,
+                    1698.84
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00014_007.000s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9590185284614563,
+                "bbox_xyxy": [
+                    142.07,
+                    831.39,
+                    255.85,
+                    1057.47
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9496450424194336,
+                "bbox_xyxy": [
+                    581.7,
+                    528.03,
+                    678.26,
+                    684.5
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9464249014854431,
+                "bbox_xyxy": [
+                    434.51,
+                    1054.87,
+                    538.56,
+                    1244.8
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9371307492256165,
+                "bbox_xyxy": [
+                    603.92,
+                    707.9,
+                    709.38,
+                    877.05
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00015_007.500s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9613717794418335,
+                "bbox_xyxy": [
+                    624.71,
+                    846.37,
+                    733.25,
+                    1021.98
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9519669413566589,
+                "bbox_xyxy": [
+                    434.0,
+                    1065.15,
+                    538.93,
+                    1255.49
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9317578077316284,
+                "bbox_xyxy": [
+                    599.27,
+                    658.49,
+                    699.91,
+                    819.3
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7663519978523254,
+                "bbox_xyxy": [
+                    141.67,
+                    1025.32,
+                    262.97,
+                    1259.05
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00016_008.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9572891592979431,
+                "bbox_xyxy": [
+                    436.63,
+                    1067.11,
+                    540.54,
+                    1259.72
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9384439587593079,
+                "bbox_xyxy": [
+                    647.38,
+                    989.93,
+                    756.84,
+                    1186.59
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9126386046409607,
+                "bbox_xyxy": [
+                    621.15,
+                    790.14,
+                    722.93,
+                    958.87
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00017_008.500s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9476637840270996,
+                "bbox_xyxy": [
+                    437.43,
+                    1072.33,
+                    543.74,
+                    1264.64
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9404478669166565,
+                "bbox_xyxy": [
+                    670.29,
+                    1153.54,
+                    786.54,
+                    1360.38
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9161670804023743,
+                "bbox_xyxy": [
+                    638.51,
+                    935.43,
+                    749.55,
+                    1114.96
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.752355694770813,
+                "bbox_xyxy": [
+                    143.93,
+                    1491.79,
+                    273.01,
+                    1790.02
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00018_009.000s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9613163471221924,
+                "bbox_xyxy": [
+                    438.81,
+                    1077.94,
+                    547.61,
+                    1271.46
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9537773132324219,
+                "bbox_xyxy": [
+                    694.69,
+                    1323.53,
+                    813.91,
+                    1564.46
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9349055290222168,
+                "bbox_xyxy": [
+                    661.42,
+                    1093.65,
+                    779.26,
+                    1284.42
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8843956589698792,
+                "bbox_xyxy": [
+                    176.99,
+                    61.26,
+                    246.22,
+                    181.35
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00019_009.500s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9589570164680481,
+                "bbox_xyxy": [
+                    691.84,
+                    1263.96,
+                    804.53,
+                    1477.6
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9572978615760803,
+                "bbox_xyxy": [
+                    441.31,
+                    1084.23,
+                    549.7,
+                    1281.4
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9461327791213989,
+                "bbox_xyxy": [
+                    722.25,
+                    1521.25,
+                    854.04,
+                    1787.58
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8859469294548035,
+                "bbox_xyxy": [
+                    184.12,
+                    325.47,
+                    260.94,
+                    454.88
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00020_010.000s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9450545907020569,
+                "bbox_xyxy": [
+                    444.09,
+                    1089.38,
+                    552.57,
+                    1287.07
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9242914915084839,
+                "bbox_xyxy": [
+                    716.1,
+                    1458.83,
+                    838.41,
+                    1693.24
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9078173041343689,
+                "bbox_xyxy": [
+                    187.91,
+                    621.3,
+                    274.96,
+                    769.02
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8438107371330261,
+                "bbox_xyxy": [
+                    750.32,
+                    1742.9,
+                    880.16,
+                    1917.17
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00021_010.500s.jpg",
+        "detections_count": 4,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9712296724319458,
+                "bbox_xyxy": [
+                    191.52,
+                    972.13,
+                    285.49,
+                    1138.42
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9553932547569275,
+                "bbox_xyxy": [
+                    448.5,
+                    1092.3,
+                    554.49,
+                    1291.73
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9015757441520691,
+                "bbox_xyxy": [
+                    745.91,
+                    1662.44,
+                    879.52,
+                    1920.0
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8958680033683777,
+                "bbox_xyxy": [
+                    736.61,
+                    1657.87,
+                    1080.0,
+                    1920.0
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00022_011.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9537639617919922,
+                "bbox_xyxy": [
+                    453.07,
+                    1095.03,
+                    557.39,
+                    1296.65
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9299473762512207,
+                "bbox_xyxy": [
+                    190.72,
+                    1373.35,
+                    291.42,
+                    1561.17
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00023_011.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9715905785560608,
+                "bbox_xyxy": [
+                    453.8,
+                    1098.51,
+                    559.75,
+                    1303.55
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7431113719940186,
+                "bbox_xyxy": [
+                    194.5,
+                    1827.48,
+                    299.31,
+                    1920.0
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00024_012.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9619429111480713,
+                "bbox_xyxy": [
+                    457.89,
+                    1104.19,
+                    562.3,
+                    1306.06
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00025_012.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9659814238548279,
+                "bbox_xyxy": [
+                    459.1,
+                    1107.29,
+                    562.52,
+                    1306.84
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00026_013.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9582992792129517,
+                "bbox_xyxy": [
+                    460.91,
+                    1111.61,
+                    568.26,
+                    1309.64
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00027_013.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9534246921539307,
+                "bbox_xyxy": [
+                    462.16,
+                    1110.96,
+                    571.08,
+                    1309.67
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00028_014.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.96104496717453,
+                "bbox_xyxy": [
+                    463.78,
+                    1111.85,
+                    572.4,
+                    1309.73
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00029_014.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9735597968101501,
+                "bbox_xyxy": [
+                    466.1,
+                    1113.7,
+                    574.27,
+                    1310.81
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00030_015.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9516515731811523,
+                "bbox_xyxy": [
+                    467.15,
+                    1127.15,
+                    576.53,
+                    1326.53
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00031_015.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9667383432388306,
+                "bbox_xyxy": [
+                    472.66,
+                    1137.74,
+                    579.47,
+                    1334.22
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00032_016.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9708616733551025,
+                "bbox_xyxy": [
+                    480.19,
+                    1139.9,
+                    579.5,
+                    1339.13
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00033_016.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9604191184043884,
+                "bbox_xyxy": [
+                    480.65,
+                    1139.27,
+                    583.11,
+                    1335.1
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00034_017.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9603828191757202,
+                "bbox_xyxy": [
+                    478.97,
+                    1121.61,
+                    581.87,
+                    1319.13
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.804122805595398,
+                "bbox_xyxy": [
+                    507.82,
+                    1702.5,
+                    615.99,
+                    1920.0
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00035_017.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9717669486999512,
+                "bbox_xyxy": [
+                    478.01,
+                    1089.91,
+                    576.78,
+                    1283.19
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9536310434341431,
+                "bbox_xyxy": [
+                    499.75,
+                    1625.89,
+                    609.43,
+                    1861.57
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00036_018.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9796472787857056,
+                "bbox_xyxy": [
+                    491.85,
+                    1588.94,
+                    601.55,
+                    1815.59
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9716436862945557,
+                "bbox_xyxy": [
+                    475.33,
+                    1064.17,
+                    574.81,
+                    1252.48
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00037_018.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9351776242256165,
+                "bbox_xyxy": [
+                    479.31,
+                    1575.19,
+                    596.21,
+                    1808.52
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9235467314720154,
+                "bbox_xyxy": [
+                    472.78,
+                    1037.41,
+                    571.89,
+                    1218.45
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7386154532432556,
+                "bbox_xyxy": [
+                    708.45,
+                    1230.38,
+                    759.96,
+                    1256.29
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00038_019.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9547414183616638,
+                "bbox_xyxy": [
+                    484.36,
+                    1596.02,
+                    595.3,
+                    1824.55
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9453730583190918,
+                "bbox_xyxy": [
+                    466.52,
+                    1018.51,
+                    567.94,
+                    1205.4
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00039_019.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8930827975273132,
+                "bbox_xyxy": [
+                    482.85,
+                    1618.01,
+                    592.09,
+                    1859.57
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8809914588928223,
+                "bbox_xyxy": [
+                    463.79,
+                    1003.14,
+                    561.71,
+                    1185.9
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00040_020.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9392066597938538,
+                "bbox_xyxy": [
+                    481.03,
+                    1646.17,
+                    588.78,
+                    1889.87
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9218404293060303,
+                "bbox_xyxy": [
+                    463.33,
+                    988.31,
+                    558.83,
+                    1169.39
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7892971038818359,
+                "bbox_xyxy": [
+                    192.03,
+                    4.0,
+                    264.91,
+                    104.52
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00041_020.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.948337972164154,
+                "bbox_xyxy": [
+                    476.44,
+                    1692.12,
+                    586.27,
+                    1920.0
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8950062394142151,
+                "bbox_xyxy": [
+                    463.37,
+                    978.71,
+                    555.92,
+                    1163.48
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8102700710296631,
+                "bbox_xyxy": [
+                    187.23,
+                    191.86,
+                    266.15,
+                    333.2
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00042_021.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9504701495170593,
+                "bbox_xyxy": [
+                    461.89,
+                    971.97,
+                    554.18,
+                    1152.7
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9092122912406921,
+                "bbox_xyxy": [
+                    478.29,
+                    1723.49,
+                    581.03,
+                    1920.0
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8642400503158569,
+                "bbox_xyxy": [
+                    176.54,
+                    430.84,
+                    262.56,
+                    587.53
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00043_021.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9284076690673828,
+                "bbox_xyxy": [
+                    461.16,
+                    956.04,
+                    553.6,
+                    1139.91
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9270221590995789,
+                "bbox_xyxy": [
+                    158.19,
+                    709.87,
+                    256.49,
+                    878.14
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9202629327774048,
+                "bbox_xyxy": [
+                    476.89,
+                    1739.62,
+                    579.88,
+                    1917.94
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00044_022.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9715879559516907,
+                "bbox_xyxy": [
+                    142.22,
+                    1032.06,
+                    243.1,
+                    1222.71
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9553444981575012,
+                "bbox_xyxy": [
+                    457.37,
+                    945.82,
+                    553.34,
+                    1119.12
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8841233253479004,
+                "bbox_xyxy": [
+                    478.99,
+                    1747.62,
+                    579.57,
+                    1916.52
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00045_022.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9592958688735962,
+                "bbox_xyxy": [
+                    115.81,
+                    1422.06,
+                    227.94,
+                    1664.9
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9553062319755554,
+                "bbox_xyxy": [
+                    457.11,
+                    923.94,
+                    551.25,
+                    1109.98
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8656609654426575,
+                "bbox_xyxy": [
+                    477.4,
+                    1763.56,
+                    585.69,
+                    1915.44
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00046_023.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9453580379486084,
+                "bbox_xyxy": [
+                    451.76,
+                    900.76,
+                    550.73,
+                    1076.75
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.88933926820755,
+                "bbox_xyxy": [
+                    480.33,
+                    1727.18,
+                    588.87,
+                    1920.0
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7654295563697815,
+                "bbox_xyxy": [
+                    108.24,
+                    1850.86,
+                    216.19,
+                    1920.0
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00047_023.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9627587795257568,
+                "bbox_xyxy": [
+                    453.33,
+                    900.57,
+                    551.08,
+                    1085.26
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7691571116447449,
+                "bbox_xyxy": [
+                    483.13,
+                    1759.89,
+                    588.3,
+                    1918.43
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00048_024.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9505822658538818,
+                "bbox_xyxy": [
+                    455.21,
+                    906.01,
+                    551.22,
+                    1092.13
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00049_024.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.950420081615448,
+                "bbox_xyxy": [
+                    451.76,
+                    910.06,
+                    551.97,
+                    1093.64
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00050_025.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9320895075798035,
+                "bbox_xyxy": [
+                    447.33,
+                    919.68,
+                    550.92,
+                    1098.6
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00051_025.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9463919401168823,
+                "bbox_xyxy": [
+                    442.41,
+                    916.95,
+                    549.53,
+                    1098.18
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00052_026.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9434852004051208,
+                "bbox_xyxy": [
+                    440.52,
+                    905.95,
+                    546.08,
+                    1089.02
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.762686550617218,
+                "bbox_xyxy": [
+                    486.5,
+                    1773.95,
+                    593.9,
+                    1917.12
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00053_026.500s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9418234825134277,
+                "bbox_xyxy": [
+                    442.42,
+                    917.11,
+                    548.3,
+                    1094.58
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7022750377655029,
+                "bbox_xyxy": [
+                    487.12,
+                    1788.43,
+                    592.73,
+                    1916.06
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00054_027.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9670016765594482,
+                "bbox_xyxy": [
+                    448.92,
+                    923.03,
+                    550.32,
+                    1107.14
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.7525970935821533,
+                "bbox_xyxy": [
+                    488.04,
+                    1805.61,
+                    599.12,
+                    1919.02
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00055_027.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9499679207801819,
+                "bbox_xyxy": [
+                    449.97,
+                    929.27,
+                    552.79,
+                    1115.53
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00056_028.000s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9589964747428894,
+                "bbox_xyxy": [
+                    453.08,
+                    934.81,
+                    553.99,
+                    1121.04
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00057_028.500s.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9637289643287659,
+                "bbox_xyxy": [
+                    459.76,
+                    946.82,
+                    556.89,
+                    1136.47
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00058_029.000s.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9632394909858704,
+                "bbox_xyxy": [
+                    459.59,
+                    951.31,
+                    561.1,
+                    1143.54
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8095952272415161,
+                "bbox_xyxy": [
+                    220.55,
+                    0.5,
+                    308.43,
+                    136.44
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00059_029.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.95156329870224,
+                "bbox_xyxy": [
+                    457.61,
+                    962.35,
+                    561.71,
+                    1151.63
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9377486705780029,
+                "bbox_xyxy": [
+                    213.36,
+                    234.26,
+                    309.11,
+                    422.93
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.8888679146766663,
+                "bbox_xyxy": [
+                    0.0,
+                    478.09,
+                    100.44,
+                    656.82
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00060_030.000s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9755682349205017,
+                "bbox_xyxy": [
+                    208.55,
+                    548.11,
+                    310.81,
+                    754.64
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9547581076622009,
+                "bbox_xyxy": [
+                    458.78,
+                    970.02,
+                    562.13,
+                    1163.95
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9076111912727356,
+                "bbox_xyxy": [
+                    0.0,
+                    635.33,
+                    92.48,
+                    816.44
+                ]
+            }
+        ]
+    },
+    {
+        "image": "eval_00061_030.500s.jpg",
+        "detections_count": 3,
+        "detections": [
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.9703209400177002,
+                "bbox_xyxy": [
+                    201.24,
+                    916.96,
+                    313.1,
+                    1139.11
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.93075031042099,
+                "bbox_xyxy": [
+                    459.46,
+                    974.17,
+                    563.7,
+                    1169.86
+                ]
+            },
+            {
+                "class_id": 0,
+                "class_name": "vehicle",
+                "confidence": 0.871476948261261,
+                "bbox_xyxy": [
+                    0.0,
+                    803.53,
+                    85.93,
+                    994.52
+                ]
+            }
+        ]
+    }
+]

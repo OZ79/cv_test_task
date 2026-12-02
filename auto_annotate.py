@@ -52,8 +52,8 @@ TARGET_CLASS_NAME = "vehicle"
 DEFAULT_MODEL = "yolov9e.pt"
 
 # Prediction parameters.
-DEFAULT_CONFIDENCE = 0.20
-DEFAULT_IOU = 0.50
+DEFAULT_CONFIDENCE = 0.05
+DEFAULT_IOU = 0.40
 DEFAULT_IMAGE_SIZE = 1280
 
 # Preview settings.

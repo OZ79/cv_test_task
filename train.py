@@ -30,6 +30,9 @@ MODEL_URL = (
     "download/v8.4.0/yolov9t.pt"
 )
 
+BASE_MODEL = 'yolov9e'
+BASE_MODEL_WEIGHTS = f'{BASE_MODEL}.pt'
+
 # Dataset.
 DATA_YAML = ROOT_DIR / "data" / "dataset" / "data.yaml"
 
@@ -48,7 +51,7 @@ FINAL_LR_FACTOR = 0.01
 WEIGHT_DECAY = 5e-4
 
 # Early stopping.
-PATIENCE = 20
+PATIENCE = 50
 
 # Reproducibility.
 SEED = 42
@@ -234,11 +237,13 @@ def validate_dataset():
 def initialize_model():
     """Load pretrained YOLOv9 model."""
 
-    download_model()
+    #download_model()
 
-    logger.info("Loading model: %s", MODEL_PATH)
+    #logger.info("Loading model: %s", MODEL_PATH)
 
-    model = YOLO(str(MODEL_PATH))
+    #model = YOLO(str(MODEL_PATH))
+
+    model = YOLO(BASE_MODEL_WEIGHTS)
 
     return model
 

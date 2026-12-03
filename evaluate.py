@@ -16,9 +16,13 @@ from ultralytics import YOLO
 
 ROOT_DIR = Path(__file__).resolve().parent
 
+#WEIGHTS_PATH = (
+#    ROOT_DIR
+#    / "runs/detect/yolov9t_vehicle_freeze_20261202_183005-2/weights/best.pt"
+#
+
 WEIGHTS_PATH = (
-    ROOT_DIR
-    / "runs/detect/yolov9t_vehicle_freeze_20261202_183005-2/weights/best.pt"
+    ROOT_DIR / "runs/detect/yolov9t_vehicle_freeze_20261202_225018-2/weights/best.pt"
 )
 
 IMAGES_DIR = ROOT_DIR / "data" / "dataset" / "images" / "val"

@@ -1,5 +1,5 @@
 {
-    "model": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/runs/detect/yolov9t_vehicle_freeze_20261202_183005-2/weights/best.pt",
+    "model": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/runs/detect/yolov9t_vehicle_freeze_20261202_225018-2/weights/best.pt",
     "device": "mps",
     "images_evaluated": 49,
     "confidence_threshold": 0.1,
@@ -13,29 +13,29 @@
     },
     "results_by_distance": {
         "0-200m": {
-            "TP": 465,
-            "FP": 1552,
-            "FN": 1363,
-            "precision": 0.23054040654437283,
-            "recall": 0.25437636761487964,
-            "f1": 0.24187256176853053,
-            "AP@0.5": 0.15166313659886344,
+            "TP": 874,
+            "FP": 1958,
+            "FN": 954,
+            "precision": 0.3086158192090395,
+            "recall": 0.47811816192560175,
+            "f1": 0.37510729613733906,
+            "AP@0.5": 0.29253726859676243,
             "frames_to_first_detection": 1,
             "time_to_first_detection_seconds": 0.0,
             "total_ground_truth": 1828
         },
         "200-400m": {
-            "TP": 0,
-            "FP": 17,
-            "FN": 58,
-            "precision": 0.0,
-            "recall": 0.0,
-            "f1": 0.0,
-            "AP@0.5": 0.002506092982992129,
-            "frames_to_first_detection": null,
-            "time_to_first_detection_seconds": null,
+            "TP": 4,
+            "FP": 143,
+            "FN": 54,
+            "precision": 0.027210884353741496,
+            "recall": 0.06896551724137931,
+            "f1": 0.03902439024390244,
+            "AP@0.5": 0.0048198210620121725,
+            "frames_to_first_detection": 3,
+            "time_to_first_detection_seconds": 2.0,
             "total_ground_truth": 58
         }
     },
-    "mAP@0.5": 0.07708461479092778
+    "mAP@0.5": 0.1486785448293873
 }

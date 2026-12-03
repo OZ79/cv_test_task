@@ -1,0 +1,20 @@
+{
+    "experiment": "yolov9t_vehicle_freeze_20261202_222958",
+    "timestamp": "20261202_222958",
+    "model": "yolov9t.pt",
+    "model_path": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/weights/yolov9t.pt",
+    "dataset": "/Users/oleksandrzazhytskyi/Git-projects/cv_test_task/data/dataset/data.yaml",
+    "epochs": 100,
+    "image_size": 640,
+    "batch_size": 4,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "final_lr_factor": 0.01,
+    "weight_decay": 0.0005,
+    "backbone_frozen_layers": 10,
+    "patience": 50,
+    "seed": 42,
+    "workers": 0,
+    "device": "mps",
+    "deterministic": true
+}
